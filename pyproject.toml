@@ -1,0 +1,22 @@
+[project]
+name = "telegram-proxy-bot"
+version = "1.0.0"
+description = "Telegram bot proxy for forwarding updates to webhook"
+authors = [{name = "Alexandra Kovshova", email = "akovshova@gmail.com"}]
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot[http2]==21.4",
+    "aiohttp==3.9.5",
+    "pydantic-settings==2.2.1",
+    "click==8.1.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.2.2",
+    "black==24.4.2",
+    "ruff==0.4.10",
+]
+
+[tool.uv]
+package = false
